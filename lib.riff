@@ -1,0 +1,14 @@
+fn math_min(a: int, b: int) -> int {
+    if a < b { return a }
+    return b
+}
+
+fn math_max(a: int, b: int) -> int {
+    if a > b { return a }
+    return b
+}
+
+fn math_clamp(value: int, low: int, high: int) -> int {
+    guard low <= high
+    return math_min(math_max(value, low), high)
+}
